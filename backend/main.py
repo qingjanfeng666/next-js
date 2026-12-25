@@ -26,7 +26,7 @@ app.add_middleware(
 )
 
 profile = {
-    "heroTitle": "关于我",
+    "heroTitle": "关于我的",
     "heroSubtitle": "项目，创意，灵感，心得，我的作品",
     "featuredWork": {
         "kicker": "作品",
